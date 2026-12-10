@@ -1,3 +1,7 @@
 # Bitácora de constitución
 
 2026-12-10: autorización de inicio «Adelante». Inspección del ZIP: 772 archivos y 23 cartapacios; marcador de release v5.3.0 verificado, discrepancia textual v5.2.0 anotada. Se prepara estructura situada candidata con tres lentes y N3 como objetivo. Revisión humana de contexto, auditoría integral, importación de canon y aplicación V5, pruebas y publicación pendientes. No se han recolectado datos ni acreditado competencias.
+
+2026-12-10: TA-G1 + TA-G2 aprobados con condiciones por decisión humana explícita. Siete elementos seleccionados: problema situado provisional; ámbito inicial candidato; activación triádica; horizonte N3 avanzado; arquitectura integral federada; constitución de los 23 cartapacios; gobernanza humana expedita. Ningún elemento excluido; observaciones: ninguna. Autorización para proceder preservando el gate de publicación final. Base revisada: 7ac17ccc914940f9052c13dbe3e9e0e01819615a. Condiciones vigentes: no certificar N3 sin evidencia; no publicar datos sensibles; no integrar main ni desplegar sin gate final. Reversión mediante nuevo commit o cierre del PR sin merge.
+
+Preflight local: ZIP SHA-256 007d439ea1bae94cdc0e610b184d90be48d548dbb1517468c8298b65bad664f1; 772 archivos, 329 directorios, 4936740 bytes extraídos; prueba CRC sin errores, ninguna ruta absoluta o con segmento ..; sin nombres de credenciales detectados por filtro básico. No equivale a auditoría de secretos. Marcador remoto v5.3.0 coincide con ZIP; resto del árbol no comparado.
