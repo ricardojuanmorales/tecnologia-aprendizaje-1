@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-10",
+  "gates": [
+    "TA-G1",
+    "TA-G2"
+  ],
+  "decision": "aprobado_con_condiciones",
+  "seleccionados": [
+    "problema situado provisional",
+    "ámbito inicial candidato",
+    "activación triádica",
+    "horizonte N3 avanzado",
+    "arquitectura integral federada",
+    "constitución de los 23 cartapacios",
+    "gobernanza humana expedita"
+  ],
+  "excluidos": [],
+  "observaciones": null,
+  "commit_revisado": "7ac17ccc914940f9052c13dbe3e9e0e01819615a",
+  "publicacion_final": "pendiente",
+  "N3": "objetivo_no_acreditado"
+}
