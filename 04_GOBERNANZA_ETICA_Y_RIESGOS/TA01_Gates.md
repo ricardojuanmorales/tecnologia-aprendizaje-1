@@ -20,3 +20,7 @@ Gates locales propuestos; no sustituyen gates canónicos. La autorización inici
 ## Publicación documental inicial
 
 2026-12-10: autorización humana expresa para integrar el README ilustrado en main y publicar la documentación vinculada. TA-G5 permanece pendiente para la publicación estable integral; esta autorización no acredita N3 ni valida funcionalidad.
+
+## Autorización documental 2026-12-16
+
+Dirección humana aprueba reorientación B1 y actualización documental publicable previa revisión, incluido README. TA-G4, TA-G5 y TA-G6 siguen pendientes; no autoriza despliegues, certificación N3, publicación de fuentes reservadas ni activación B2/B3. Gobernanza colaborativa pendiente de reunión.

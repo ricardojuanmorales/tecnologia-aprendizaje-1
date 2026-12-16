@@ -9,6 +9,28 @@
 ![Madurez](https://img.shields.io/badge/Objetivo-N3%20Avanzado-orange)
 ![Gobernanza](https://img.shields.io/badge/Gobernanza-Humana-green)
 
+## Bloque 1: constitución documental y fundamentos (2026-12-16)
+
+Prioridad aprobada: construir una base filosófica, epistemológica y educativa sólida mediante acopio, análisis, contrastación y síntesis. Los bloques estratégicos organizan trabajo; no sustituyen los gates. B2 (activación tecnológica) y B3 (experimentación) se difieren; B4 (calidad documental) y B5 (continuidad y sostenibilidad) apoyan transversalmente; B6 (gobernanza colaborativa) se reserva para deliberación con colegas. La autoridad decisional permanece en la dirección humana.
+
+```mermaid
+flowchart LR
+ A[Fuentes autorizadas] --> B[Análisis crítico PH + IT + AT]
+ B --> C[Tratado]
+ B --> D[Base modular]
+ C <--> D
+ C --> E[Revisión humana]
+ D --> E
+ E --> F[Memoria versionada]
+ F --> A
+```
+
+Régimen híbrido: fuentes reservadas e instrumentos privados fuera de GitHub; únicamente síntesis propias y referencias públicas revisadas. El tratado v0.2 es experimental, no una revisión sistemática ni una validación. La autorización documental del 16 de diciembre no cierra TA-G4, TA-G5 o TA-G6 ni acredita N3.
+
+- [Fundamentos y base modular](01_FUNDAMENTO_FILOSOFICO/Fundamentos_TA/README.md)
+- [Orientación estratégica](00_CONTROL_MAESTRO/TA01_Bloque_1.md)
+- [Informe ejecutivo](18_DOCUMENTACION_ACTIVA/Informes_Ejecutivos/2026-12-16_TA01_Fundamentos_Informe_v1_0.md)
+
 ## 1. Bienvenida y propósito
 
 Tecnología y Aprendizaje constituye un espacio de investigación, desarrollo tecnológico, creación y experimentación educativa orientado a comprender las relaciones entre el ser humano, el conocimiento, las tecnologías y la inteligencia artificial. Aspira a constituir un laboratorio vivo de aprendizaje transdisciplinario, capaz de investigar sus propias prácticas, conservar memoria, evaluar resultados y evolucionar bajo gobernanza humana.
